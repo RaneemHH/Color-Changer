@@ -78,14 +78,9 @@ class _ColorChangerState extends State<ColorChanger> {
               onPressed: changeColor,
               style: TextButton.styleFrom(
                 padding: EdgeInsets.all(20),
-                side: const BorderSide(
-                  color: Colors.white, // ✅ border color
-                  width: 1, // ✅ border thickness
-                ),
+                side: const BorderSide(color: Colors.white, width: 1),
                 shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadius.circular(
-                    30,
-                  ), // ✅ rounded corners (optional)
+                  borderRadius: BorderRadius.circular(30),
                 ),
               ),
               child: Text(
@@ -119,7 +114,7 @@ class _ColorChangerState extends State<ColorChanger> {
             ),
             SizedBox(height: 10),
             Text(
-              'Alignment: ${_alignmentName}',
+              'Alignment: $_alignmentName',
               style: TextStyle(
                 color: Colors.black,
                 fontSize: 15,
